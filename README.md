@@ -4,12 +4,13 @@
 
 ## 最新一期
 
-### 2026-12-16 · [God's Eye View](https://github.com/bilawalsidhu/gods-eye-view)
+### 2026-12-17 · [GeoLibre](https://github.com/opengeos/GeoLibre)
 
-浏览器里的「间谍卫星模拟器」，数据全是真的：Cesium 3D 地球上实时叠卫星、航班、船舶与公开摄像头，点选即可追踪，近 7 万星。本期仅推荐（官网体验型，不部署）。[看本期详情](entries/2026-12-16.md)
+轻量云原生 GIS 平台：浏览器打开就能用，数据本地算不上传，DuckDB 空间 SQL 加 1000+ 地理处理工具全在浏览器里跑，还有 Tauri 桌面版与 Python 包。本期仅推荐（官方网页版可直接用，自部署等于整仓镜像）。[看本期详情](entries/2026-12-17.md)
 
 ## 往期索引
 
+- [2026-12-17 · GeoLibre](entries/2026-12-17.md)（仅推荐）
 - [2026-12-16 · God's Eye View](entries/2026-12-16.md)（仅推荐）
 
 ## 挑选口径
