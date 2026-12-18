@@ -4,12 +4,13 @@
 
 ## 最新一期
 
-### 2026-12-17 · [GeoLibre](https://github.com/opengeos/GeoLibre)
+### 2026-12-18 · [Turf](https://github.com/Turfjs/turf)
 
-轻量云原生 GIS 平台：浏览器打开就能用，数据本地算不上传，DuckDB 空间 SQL 加 1000+ 地理处理工具全在浏览器里跑，还有 Tauri 桌面版与 Python 包。本期仅推荐（官方网页版可直接用，自部署等于整仓镜像）。[看本期详情](entries/2026-12-17.md)
+模块化空间分析引擎：116 个小包把最近点、缓冲区、点面判定、扇区、泰森多边形、聚类、格网、等值线都备齐，浏览器与 Node 都能跑，按需引单个函数即可。本期仅推荐（纯代码库，`npm install @turf/turf` 或看 turfjs.org 示例）。[看本期详情](entries/2026-12-18.md)
 
 ## 往期索引
 
+- [2026-12-18 · Turf](entries/2026-12-18.md)（仅推荐）
 - [2026-12-17 · GeoLibre](entries/2026-12-17.md)（仅推荐）
 - [2026-12-16 · God's Eye View](entries/2026-12-16.md)（仅推荐）
 
