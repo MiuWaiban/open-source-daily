@@ -4,12 +4,13 @@
 
 ## 最新一期
 
-### 2026-12-19 · [CesiumJS](https://github.com/CesiumGS/cesium)
+### 2026-12-20 · [Kepler.gl](https://github.com/keplergl/kepler.gl)
 
-浏览器里的 3D 地球与地图库：WebGL 渲染、高精度 WGS84、3D Tiles 流式加载海量三维数据，God's Eye View 的底座就是它，Python 生成的 GeoJSON/CZML 也能直接喂给它。本期候选·可部署（拟建 Pages 静态 3D 地球小站、开放底图免令牌，已入围月底评选）。[看本期详情](entries/2026-12-19.md)
+为大规模地理数据而生的可视化应用：MapLibre GL 加 deck.gl 底座，百万级点实时渲染、六边形与网格聚合在 GPU 上现算，还有轨迹时间回放；Python 侧有 Jupyter widget，脚本算完就地看图。本期候选·可部署（拟建 Pages 静态探索站、开放底图免令牌、本地拖文件探索，已入围月底评选）。[看本期详情](entries/2026-12-20.md)
 
 ## 往期索引
 
+- [2026-12-20 · Kepler.gl](entries/2026-12-20.md)（候选·可部署）
 - [2026-12-19 · CesiumJS](entries/2026-12-19.md)（候选·可部署）
 - [2026-12-18 · Turf](entries/2026-12-18.md)（仅推荐）
 - [2026-12-17 · GeoLibre](entries/2026-12-17.md)（仅推荐）
