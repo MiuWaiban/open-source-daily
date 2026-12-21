@@ -4,12 +4,13 @@
 
 ## 最新一期
 
-### 2026-12-20 · [Kepler.gl](https://github.com/keplergl/kepler.gl)
+### 2026-12-21 · [react-map-gl](https://github.com/visgl/react-map-gl)
 
-为大规模地理数据而生的可视化应用：MapLibre GL 加 deck.gl 底座，百万级点实时渲染、六边形与网格聚合在 GPU 上现算，还有轨迹时间回放；Python 侧有 Jupyter widget，脚本算完就地看图。本期候选·可部署（拟建 Pages 静态探索站、开放底图免令牌、本地拖文件探索，已入围月底评选）。[看本期详情](entries/2026-12-20.md)
+给 MapLibre GL JS 与 Mapbox GL JS 套 React 接口的组件库（vis.gl 出品）：Source/Layer 声明式写图层、受控 viewState 管相机，聚合、热力、筛选、画选区、双图对比都有现成示例，WebGL 渲染路线与昨天 Kepler.gl 的底座同源。本期候选·可部署（拟建 Pages 地图实验站、MapLibre 加开放底图免令牌、示例数据验证扇区与聚合，已入围月底评选）。[看本期详情](entries/2026-12-21.md)
 
 ## 往期索引
 
+- [2026-12-21 · react-map-gl](entries/2026-12-21.md)（候选·可部署）
 - [2026-12-20 · Kepler.gl](entries/2026-12-20.md)（候选·可部署）
 - [2026-12-19 · CesiumJS](entries/2026-12-19.md)（候选·可部署）
 - [2026-12-18 · Turf](entries/2026-12-18.md)（仅推荐）
