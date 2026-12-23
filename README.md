@@ -4,12 +4,12 @@
 
 ## 最新一期
 
-### 2026-12-22 · [deck.gl](https://github.com/visgl/deck.gl)
+### 2026-12-23 · [NoModem](https://github.com/jonathanmuller/NoModem)
 
-GPU 驱动的大规模数据可视化框架（vis.gl 出品）：散点、六边形与网格聚合、热力、扇区多边形都在 GPU 上画，拾取与筛选内置，还有 Python 的 pydeck；是 Kepler.gl 与 react-map-gl 同生态里负责「画得动」的那一层。本期候选·可部署（拟建 Pages 实验站、MapLibre 加开放底图免令牌、模拟扇区与采样点验证聚合与拾取，已入围月底评选）。[看本期详情](entries/2026-12-22.md)
-
+把约 5 美元的 ESP32-S3 变成 4G LTE「手机」：无基带芯片、无实体 SIM，Wi-Fi 射频当 SDR、SoftSIM 代替卡；还带只收不发的小区扫描器，一块开发板就能扫出附近小区的频点、Band、PCI、带宽、PLMN、TAC 与 Cell ID，可与工参逐项对照。本期仅推荐（需 ESP32-S3 硬件、AGPL-3.0、签入涉及 SoftSIM 与授权频段发射，无 Pages/Actions 部署形态）。[看本期详情](entries/2026-12-23.md)
 ## 往期索引
 
+- [2026-12-23 · NoModem](entries/2026-12-23.md)（仅推荐）
 - [2026-12-22 · deck.gl](entries/2026-12-22.md)（候选·可部署）
 - [2026-12-21 · react-map-gl](entries/2026-12-21.md)（候选·可部署）
 - [2026-12-20 · Kepler.gl](entries/2026-12-20.md)（候选·可部署）
