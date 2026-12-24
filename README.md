@@ -4,11 +4,13 @@
 
 ## 最新一期
 
-### 2026-12-23 · [NoModem](https://github.com/jonathanmuller/NoModem)
+### 2026-12-24 · [江山时序（jiangshan-map）](https://github.com/DeanChensj/jiangshan-map)
 
-把约 5 美元的 ESP32-S3 变成 4G LTE「手机」：无基带芯片、无实体 SIM，Wi-Fi 射频当 SDR、SoftSIM 代替卡；还带只收不发的小区扫描器，一块开发板就能扫出附近小区的频点、Band、PCI、带宽、PLMN、TAC 与 Cell ID，可与工参逐项对照。本期仅推荐（需 ESP32-S3 硬件、AGPL-3.0、签入涉及 SoftSIM 与授权频段发射，无 Pages/Actions 部署形态）。[看本期详情](entries/2026-12-23.md)
+一张能拖着时间走的中国历史交互地图：公元前 403 年到现在、18 个时期、200 多个疆域快照，拖时间轴疆域与都城同步变，点古城看 18 期地名沿革，还能沿李白、苏轼的足迹「点人溯事」。它处理地图、时间轴、全局搜索与深链接的手法，和图层查看器同门，值得对照。本期仅推荐（GPL-3.0、价值在整套图集数据，官方演示站直接可玩）。[看本期详情](entries/2026-12-24.md)
+
 ## 往期索引
 
+- [2026-12-24 · 江山时序（jiangshan-map）](entries/2026-12-24.md)（仅推荐）
 - [2026-12-23 · NoModem](entries/2026-12-23.md)（仅推荐）
 - [2026-12-22 · deck.gl](entries/2026-12-22.md)（候选·可部署）
 - [2026-12-21 · react-map-gl](entries/2026-12-21.md)（候选·可部署）
