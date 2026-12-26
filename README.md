@@ -4,12 +4,13 @@
 
 ## 最新一期
 
-### 2026-12-25 · [maptalks（maptalks-gl）](https://github.com/maptalks/maptalks.js)
+### 2026-12-26 · [Smooth](https://github.com/fursonek/smooth)
 
-一套轻量可插拔的 2D/3D 一体地图库，正在升级为纯 WebGL 驱动的 maptalks-gl：矢量瓦片、3D Tiles、GLTF、多边形层与 3D 分析同框，2D 看分布、3D 看高程不用换引擎。它处理矢量瓦片按需加载与图层编组的手法，和图层查看器同门，值得对照实验。本期候选·可部署（MIT，拟建 Pages 静态实验站），已入围 2027-01-01 月度评选。[看本期详情](entries/2026-12-25.md)
+一个给 Windows 11 换壳的原生 Rust 程序，昨天建仓一天多冲到 2,833 星：一个程序顶替任务栏、开始菜单、Alt+Tab 与快速设置，剪贴板历史带图预览、截图暂存拖拽、AI 套餐额度压成任务栏小环。先用 `--try` 模式在原任务栏旁试跑、不改系统状态。本期仅推荐（Windows 桌面软件、GPL-3.0，装不了到 GitHub 上跑），不参加月底评选。[看本期详情](entries/2026-12-26.md)
 
 ## 往期索引
 
+- [2026-12-26 · Smooth](entries/2026-12-26.md)（仅推荐）
 - [2026-12-25 · maptalks（maptalks-gl）](entries/2026-12-25.md)（候选·可部署）
 - [2026-12-24 · 江山时序（jiangshan-map）](entries/2026-12-24.md)（仅推荐）
 - [2026-12-23 · NoModem](entries/2026-12-23.md)（仅推荐）
