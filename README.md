@@ -4,12 +4,13 @@
 
 ## 最新一期
 
-### 2026-12-26 · [Smooth](https://github.com/fursonek/smooth)
+### 2026-12-27 · [Bloodshot](https://github.com/anomalyco/bloodshot)
 
-一个给 Windows 11 换壳的原生 Rust 程序，昨天建仓、一天多冲到 2,833 星：一个程序顶替任务栏、开始菜单、Alt+Tab 与快速设置，剪贴板历史带图预览、截图暂存拖拽、AI 套餐额度压成任务栏小环。先用 `--try` 模式在原任务栏旁试跑、不改系统状态。本期仅推荐（Windows 桌面软件、GPL-3.0，装不了到 GitHub 上跑），不参加月底评选。[看本期详情](entries/2026-12-26.md)
+一个「用代码写电影」的片场，前天建仓、一天多冲到 2,970 星：3D 建模、路径追踪、模拟、合成、剪辑与声音混音写在同一份代码里，每一帧独立渲染、结果确定可复现，改参数不用重编译就能重渲一帧。正式 CLI 只支持 macOS（Apple Silicon）与 Linux，Windows 还在实验阶段。本期仅推荐（原生 CLI、Linux 工具链重、无 Pages 形态），不参加月底评选。[看本期详情](entries/2026-12-27.md)
 
 ## 往期索引
 
+- [2026-12-27 · Bloodshot](entries/2026-12-27.md)（仅推荐）
 - [2026-12-26 · Smooth](entries/2026-12-26.md)（仅推荐）
 - [2026-12-25 · maptalks（maptalks-gl）](entries/2026-12-25.md)（候选·可部署）
 - [2026-12-24 · 江山时序（jiangshan-map）](entries/2026-12-24.md)（仅推荐）
