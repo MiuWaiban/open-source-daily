@@ -4,12 +4,13 @@
 
 ## 最新一期
 
-### 2026-12-27 · [Bloodshot](https://github.com/anomalyco/bloodshot)
+### 2026-12-28 · [Blood Browser](https://github.com/context-dot-dev/blood-browser)
 
-一个「用代码写电影」的片场，前天建仓、一天多冲到 2,970 星：3D 建模、路径追踪、模拟、合成、剪辑与声音混音写在同一份代码里，每一帧独立渲染、结果确定可复现，改参数不用重编译就能重渲一帧。正式 CLI 只支持 macOS（Apple Silicon）与 Linux，Windows 还在实验阶段。本期仅推荐（原生 CLI、Linux 工具链重、无 Pages 形态），不参加月底评选。[看本期详情](entries/2026-12-27.md)
+一个从零写起的无头浏览器，整个就一个约 26 MB 的文件、里面没有 Chromium，12 月 26 日凌晨（北京时间）建仓、两天多冲到 3,307 星：跑完页面 JS 交出 HTML / Markdown / 结构化数据，能截图存 PDF，Playwright、Puppeteer、Selenium（Python 可接）与 MCP 都能直接连。官方自测爬 933 页只用 29 MB 内存；短板也写明了——重型应用会慢、还没做安全审计。本期候选·可部署（MIT、能在 Actions 里跑，拟做每日站点快照画廊），已入围 2027-01-01 月度评选。[看本期详情](entries/2026-12-28.md)
 
 ## 往期索引
 
+- [2026-12-28 · Blood Browser](entries/2026-12-28.md)（候选·可部署）
 - [2026-12-27 · Bloodshot](entries/2026-12-27.md)（仅推荐）
 - [2026-12-26 · Smooth](entries/2026-12-26.md)（仅推荐）
 - [2026-12-25 · maptalks（maptalks-gl）](entries/2026-12-25.md)（候选·可部署）
