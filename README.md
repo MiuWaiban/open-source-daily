@@ -4,12 +4,13 @@
 
 ## 最新一期
 
-### 2026-12-28 · [Blood Browser](https://github.com/context-dot-dev/blood-browser)
+### 2026-12-29 · [ShadowBroker](https://github.com/BigBodyCobain/Shadowbroker)
 
-一个从零写起的无头浏览器，整个就一个约 26 MB 的文件、里面没有 Chromium，12 月 26 日凌晨（北京时间）建仓、两天多冲到 3,307 星：跑完页面 JS 交出 HTML / Markdown / 结构化数据，能截图存 PDF，Playwright、Puppeteer、Selenium（Python 可接）与 MCP 都能直接连。官方自测爬 933 页只用 29 MB 内存；短板也写明了——重型应用会慢、还没做安全审计。本期候选·可部署（MIT、能在 Actions 里跑，拟做每日站点快照画廊），已入围 2027-01-01 月度评选。[看本期详情](entries/2026-12-28.md)
+把 60+ 路公开实时信号（航班、船舶、卫星、地震、公开摄像头、GPS 干扰等）汇到一张暗色地图上的 OSINT 平台，Next.js + MapLibre GL 前端、FastAPI + Python 后端，40+ 图层可开关，右键任意位置看国家档案与最新 Sentinel-2 卫星图，今年 3 月建仓已冲到 12,020 星。本期仅推荐（完整版要自有服务器加各数据源密钥、AGPL-3.0，不入围月度评选；公开预览地图可直接打开玩）。[看本期详情](entries/2026-12-29.md)
 
 ## 往期索引
 
+- [2026-12-29 · ShadowBroker](entries/2026-12-29.md)（仅推荐）
 - [2026-12-28 · Blood Browser](entries/2026-12-28.md)（候选·可部署）
 - [2026-12-27 · Bloodshot](entries/2026-12-27.md)（仅推荐）
 - [2026-12-26 · Smooth](entries/2026-12-26.md)（仅推荐）
