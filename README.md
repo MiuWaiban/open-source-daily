@@ -4,12 +4,13 @@
 
 ## 最新一期
 
-### 2026-12-29 · [ShadowBroker](https://github.com/BigBodyCobain/Shadowbroker)
+### 2026-12-30 · [ESP32 Space Observatory](https://github.com/Keven-Crick/esp32-space-observatory)
 
-把 60+ 路公开实时信号（航班、船舶、卫星、地震、公开摄像头、GPS 干扰等）汇到一张暗色地图上的 OSINT 平台，Next.js + MapLibre GL 前端、FastAPI + Python 后端，40+ 图层可开关，右键任意位置看国家档案与最新 Sentinel-2 卫星图，今年 3 月建仓已冲到 12,020 星。本期仅推荐（完整版要自有服务器加各数据源密钥、AGPL-3.0，不入围月度评选；公开预览地图可直接打开玩）。[看本期详情](entries/2026-12-29.md)
+一块约 6 美元的 ESP32-C6 加贴纸天线贴窗边，只收不发地扫本地 LTE / 5G 小区（解 MIB / SIB1 公开广播）、蓝牙与 Wi-Fi，在有 Starlink Direct to Cell 服务的国家还能听卫星直连手机的信号，配一张实时星空页；12 月 25 日建仓五天 702 星。本期仅推荐（核心是本地硬件固件、GPL-3.0，不入围月度评选；无硬件可跑 Python 演示页）。[看本期详情](entries/2026-12-30.md)
 
 ## 往期索引
 
+- [2026-12-30 · ESP32 Space Observatory](entries/2026-12-30.md)（仅推荐）
 - [2026-12-29 · ShadowBroker](entries/2026-12-29.md)（仅推荐）
 - [2026-12-28 · Blood Browser](entries/2026-12-28.md)（候选·可部署）
 - [2026-12-27 · Bloodshot](entries/2026-12-27.md)（仅推荐）
