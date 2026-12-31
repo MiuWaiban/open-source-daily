@@ -4,12 +4,13 @@
 
 ## 最新一期
 
-### 2026-12-30 · [ESP32 Space Observatory](https://github.com/Keven-Crick/esp32-space-observatory)
+### 2026-12-31 · [Tinydroid](https://github.com/zhinea/tinydroid)
 
-一块约 6 美元的 ESP32-C6 加贴纸天线贴窗边，只收不发地扫本地 LTE / 5G 小区（解 MIB / SIB1 公开广播）、蓝牙与 Wi-Fi，在有 Starlink Direct to Cell 服务的国家还能听卫星直连手机的信号，配一张实时星空页；12 月 25 日建仓五天 702 星。本期仅推荐（核心是本地硬件固件、GPL-3.0，不入围月度评选；无硬件可跑 Python 演示页）。[看本期详情](entries/2026-12-30.md)
+像 Wine 一样跑安卓应用的兼容层：不模拟整台手机、不用虚拟化，把 APK 拖进窗口就能用（安卓 11），实测同一应用内存从模拟器的 2,962 MB 降到 6 MB；12 月 28 日建仓三天 3,667 星。本期仅推荐（本地桌面兼容层、个人免费企业付费的自定义许可，不入围月度评选；下 Releases 包拖 APK 即可试）。[看本期详情](entries/2026-12-31.md)
 
 ## 往期索引
 
+- [2026-12-31 · Tinydroid](entries/2026-12-31.md)（仅推荐）
 - [2026-12-30 · ESP32 Space Observatory](entries/2026-12-30.md)（仅推荐）
 - [2026-12-29 · ShadowBroker](entries/2026-12-29.md)（仅推荐）
 - [2026-12-28 · Blood Browser](entries/2026-12-28.md)（候选·可部署）
