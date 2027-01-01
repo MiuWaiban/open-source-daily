@@ -20,7 +20,7 @@
 - [2026-12-25 · maptalks（maptalks-gl）](entries/2026-12-25.md)（候选·可部署）
 - [2026-12-24 · 江山时序（jiangshan-map）](entries/2026-12-24.md)（仅推荐）
 - [2026-12-23 · NoModem](entries/2026-12-23.md)（仅推荐）
-- [2026-12-22 · deck.gl](entries/2026-12-22.md)（候选·可部署）
+- [2026-12-22 · deck.gl](entries/2026-12-22.md)（已部署（2027 年 1 月月度部署））
 - [2026-12-21 · react-map-gl](entries/2026-12-21.md)（候选·可部署）
 - [2026-12-20 · Kepler.gl](entries/2026-12-20.md)（候选·可部署）
 - [2026-12-19 · CesiumJS](entries/2026-12-19.md)（候选·可部署）
