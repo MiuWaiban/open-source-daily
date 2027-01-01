@@ -4,12 +4,13 @@
 
 ## 最新一期
 
-### 2026-12-31 · [Tinydroid](https://github.com/zhinea/tinydroid)
+### 2027-01-01 · [Wet Pixels](https://github.com/DeadInternetStudios/wet-pixels)
 
-像 Wine 一样跑安卓应用的兼容层：不模拟整台手机、不用虚拟化，把 APK 拖进窗口就能用（安卓 11），实测同一应用内存从模拟器的 2,962 MB 降到 6 MB；12 月 28 日建仓三天 3,667 星。本期仅推荐（本地桌面兼容层、个人免费企业付费的自定义许可，不入围月度评选；下 Releases 包拖 APK 即可试）。[看本期详情](entries/2026-12-31.md)
+给像素画加「活光」的 Python 工具包：精灵分层、标锚点后导出精灵表 PNG + JSON 帧数据，配合法线贴图能在 Godot 里吃实时光照与天气；只要 Python + Pillow 就能本地跑，12 月 30 日建仓两天 3,885 星。本期候选·可部署（拟建 pixel-light-lab 每日出图画廊，已入围 1 月候选月度评选）。[看本期详情](entries/2027-01-01.md)
 
 ## 往期索引
 
+- [2027-01-01 · Wet Pixels](entries/2027-01-01.md)（候选·可部署）
 - [2026-12-31 · Tinydroid](entries/2026-12-31.md)（仅推荐）
 - [2026-12-30 · ESP32 Space Observatory](entries/2026-12-30.md)（仅推荐）
 - [2026-12-29 · ShadowBroker](entries/2026-12-29.md)（仅推荐）
