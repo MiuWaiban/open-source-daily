@@ -4,12 +4,13 @@
 
 ## 最新一期
 
-### 2027-01-01 · [Wet Pixels](https://github.com/DeadInternetStudios/wet-pixels)
+### 2027-01-02 · [Trapman](https://github.com/colombo-77/Trapman)
 
-给像素画加「活光」的 Python 工具包：精灵分层、标锚点后导出精灵表 PNG + JSON 帧数据，配合法线贴图能在 Godot 里吃实时光照与天气；只要 Python + Pillow 就能本地跑，12 月 30 日建仓两天 3,885 星。本期候选·可部署（拟建 pixel-light-lab 每日出图画廊，已入围 1 月候选月度评选）。[看本期详情](entries/2027-01-01.md)
+专给 AI 攻击智能体的无尽蜜罐迷宫：一份 secret 确定性算出 48,384 台虚构主机与 13 类服务，每条线索都打开下一个服务、永远走不到头，后面没有真系统，只耗对方的时间与 token；Node 20+ 无依赖，12 月 28 日建仓五天 2,439 星。本期候选·可部署（拟建 trapman-maze-lab 内存爬取报告与网络图，已入围 1 月候选月度评选）。[看本期详情](entries/2027-01-02.md)
 
 ## 往期索引
 
+- [2027-01-02 · Trapman](entries/2027-01-02.md)（候选·可部署）
 - [2027-01-01 · Wet Pixels](entries/2027-01-01.md)（候选·可部署）
 - [2026-12-31 · Tinydroid](entries/2026-12-31.md)（仅推荐）
 - [2026-12-30 · ESP32 Space Observatory](entries/2026-12-30.md)（仅推荐）
